@@ -5,10 +5,11 @@ import { ProjectGallery, ProjectPlayer } from '../components/ProjectMedia';
 import { ProjectCard } from '../components/ProjectCard';
 import { useLanguage } from '../context/LanguageContext';
 import { PROJECTS } from '../data/projects';
+import { resolveProjectSocialImage } from '../data/seo';
 
 export function ProjectDetailPage() {
   const { slug } = useParams<{ slug: string }>();
-  const { copy, getCategoryLabel, localizeProject } = useLanguage();
+  const { language, copy, getCategoryLabel, localizeProject } = useLanguage();
 
   const currentIndex = PROJECTS.findIndex((p) => p.slug === slug);
   const rawProject = currentIndex >= 0 ? PROJECTS[currentIndex] : undefined;
@@ -61,12 +62,19 @@ export function ProjectDetailPage() {
 
   const primaryMedia = project.mediaLinks[0];
   const categoryDisplay = getCategoryLabel(project.category);
+  const socialImage = resolveProjectSocialImage(project, language);
 
   return (
     <>
       <PageMeta
         title={`${project.title} (${project.yearLabel}) — MUFAI`}
         description={`${project.shortDescription} ${copy.detail.role}: ${project.role}.`}
+        canonicalPath={`/work/${project.slug}`}
+        ogType="article"
+        imageUrl={socialImage.url}
+        imageAlt={socialImage.alt}
+        imageWidth={socialImage.width}
+        imageHeight={socialImage.height}
       />
 
       {/* Breadcrumb & Header */}

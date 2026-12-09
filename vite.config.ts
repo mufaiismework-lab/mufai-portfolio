@@ -3,17 +3,16 @@ import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
+import {prerenderStaticRoutes} from './scripts/prerenderRoutes.ts';
 
 export default defineConfig(() => {
   return {
     plugins: [
       react(),
       tailwindcss(),
-      // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
-      // in production builds. Do not remove.
+      // Copies src/assets into dist/ and prerenders per-route SEO/Open Graph HTML files.
       {
-        name: 'copy-unbundled-src-assets',
+        name: 'copy-and-prerender-routes',
         apply: 'build',
         closeBundle(error?: Error): void {
           if (error) {
@@ -25,6 +24,8 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+          const count = prerenderStaticRoutes(distDir);
+          console.log(`[prerender] Generated ${count} static route HTML files with SEO/OG metadata.`);
         },
       },
     ],

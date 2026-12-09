@@ -105,7 +105,9 @@ export function Footer() {
               <li className="pt-2">
                 <a
                   href={PROFILE_META.cvPdfPath}
-                  download="Muhammad_Fadilah_Ikhwan-CV-2026.pdf"
+                  download="MUFAI-CV-2026.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-4 py-2.5 text-xs font-medium border border-[#F2EFE8]/30 text-[#F2EFE8] hover:bg-[#FFFFFF] hover:text-[#202020] transition-colors whitespace-nowrap"
                 >
                   <Download className="w-3.5 h-3.5" aria-hidden="true" />

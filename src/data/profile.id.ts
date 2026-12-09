@@ -21,6 +21,24 @@ export const PROFILE_META_ID = {
   ],
 };
 
+export const CORE_COMPETENCIES_ID: string[] = [
+  'Strategi Kreatif & Pengembangan Merek',
+  'Produksi Film & Dokumenter',
+  'Penceritaan Visual',
+  'Pengarahan Kreatif',
+  'Strategi Konten',
+  'Pemasaran Digital',
+  'Pengembangan Kampanye',
+  'Manajemen Produksi',
+  'Media Sosial',
+  'Pengembangan Situs Web & Funnel',
+  'Kolaborasi Tim',
+  'Pengembangan Lokakarya & Kurikulum',
+];
+
+export const TEACHING_CURRICULUM_NOTE_ID =
+  'Menyusun materi pembelajaran dan kurikulum lokakarya secara mandiri berdasarkan pengalaman praktis serta penguasaan bidang.';
+
 export const EMPLOYMENT_TYPE_ID: Record<ExperienceItem['employmentType'], string> = {
   'Full Time': 'Penuh Waktu',
   Freelance: 'Lepas',

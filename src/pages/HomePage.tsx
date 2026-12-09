@@ -420,7 +420,9 @@ export function HomePage() {
 
                 <a
                   href={PROFILE_META.cvPdfPath}
-                  download="Muhammad_Fadilah_Ikhwan-CV-2026.pdf"
+                  download="MUFAI-CV-2026.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-medium border border-[#202020]/25 text-[#202020] hover:border-[#202020] transition-colors whitespace-nowrap"
                 >
                   <Download className="w-4 h-4" aria-hidden="true" />
@@ -571,7 +573,9 @@ export function HomePage() {
               </Link>
               <a
                 href={PROFILE_META.cvPdfPath}
-                download="Muhammad_Fadilah_Ikhwan-CV-2026.pdf"
+                download="MUFAI-CV-2026.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 max-w-full px-6 py-3.5 text-sm font-medium text-center border border-[#F2EFE8]/30 text-[#F2EFE8] hover:bg-[#F2EFE8] hover:text-[#202020] transition-colors sm:whitespace-nowrap"
               >
                 <Download className="w-4 h-4 shrink-0" aria-hidden="true" />

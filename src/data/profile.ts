@@ -13,10 +13,12 @@ export const PROFILE_META = {
   descriptor: 'Creative Strategist | Filmmaker | Visual Storyteller | Creative Producer',
   location: 'Jakarta, Indonesia',
   experienceSpan: '8+ years',
+  phone: '+62 813-6744-2868',
   email: 'mufaiisme@gmail.com',
+  website: 'https://mufaiisme-works.netlify.app/',
   linkedin: 'https://www.linkedin.com/in/mufai',
   instagram: 'https://www.instagram.com/mufaiisme/',
-  cvPdfPath: '/assets/aistudio/Muhammad_Fadilah_Ikhwan-CV-2026__2__97766399.pdf',
+  cvPdfPath: '/assets/MUFAI-CV-2026.pdf',
   mainStatement: 'I develop ideas, shape stories, and create meaningful visual experiences.',
   headline: 'Stories have the power to make things matter.',
   supporting: 'Creative Strategy. Visual Storytelling. Meaningful Work.',
@@ -37,6 +39,24 @@ export const PROFILE_META = {
     '1laF4_DI1pL5NWzQ2IHTQCGLcTCfJEQHk',
   ],
 };
+
+export const CORE_COMPETENCIES: string[] = [
+  'Creative Strategy & Brand Development',
+  'Documentary & Film Production',
+  'Visual Storytelling',
+  'Creative Direction',
+  'Content Strategy',
+  'Digital Marketing',
+  'Campaign Development',
+  'Production Management',
+  'Social Media',
+  'Website & Funnel Development',
+  'Team Collaboration',
+  'Workshop & Curriculum Development',
+];
+
+export const TEACHING_CURRICULUM_NOTE =
+  'Developed learning materials and workshop curricula independently based on practical experience and subject knowledge.';
 
 export const EXPERIENCES: ExperienceItem[] = [
   {

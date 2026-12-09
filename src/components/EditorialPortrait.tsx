@@ -5,30 +5,30 @@ import { useLanguage } from '../context/LanguageContext';
 
 const PORTRAIT_ASSETS = [
   {
+    localUrl: '/assets/portraits/mufai-profile-8514.webp',
+    srcSet: '/assets/portraits/mufai-profile-8514-480w.webp 480w, /assets/portraits/mufai-profile-8514.webp 729w',
+    sourceUrl: '/assets/aistudio/IMG_8514_d772511a.JPG',
+    alt: 'Studio portrait of Muhammad Fadilah Ikhwan (MUFAI) in dark blazer and white shirt against pink background',
+    altId: 'Potret studio Muhammad Fadilah Ikhwan (MUFAI) mengenakan jas gelap dan kemeja putih dengan latar merah muda',
+  },
+  {
     localUrl: '/assets/portraits/mufai-portrait-1.webp',
     srcSet: '/assets/portraits/mufai-portrait-1-480w.webp 480w, /assets/portraits/mufai-portrait-1.webp 800w',
-    driveId: PROFILE_META.portraitDriveIds[0],
+    sourceUrl: `https://drive.google.com/file/d/${PROFILE_META.portraitDriveIds[0]}/view?usp=sharing`,
     alt: 'Portrait of Muhammad Fadilah Ikhwan (MUFAI) operating a Sony cinema camera on location',
     altId: 'Potret Muhammad Fadilah Ikhwan (MUFAI) mengoperasikan kamera sinema Sony di lokasi',
   },
   {
     localUrl: '/assets/portraits/mufai-portrait-2.webp',
     srcSet: '/assets/portraits/mufai-portrait-2-480w.webp 480w, /assets/portraits/mufai-portrait-2.webp 960w',
-    driveId: PROFILE_META.portraitDriveIds[1],
+    sourceUrl: `https://drive.google.com/file/d/${PROFILE_META.portraitDriveIds[1]}/view?usp=sharing`,
     alt: 'Editorial studio portrait of Muhammad Fadilah Ikhwan (MUFAI) in denim jacket',
     altId: 'Potret studio editorial Muhammad Fadilah Ikhwan (MUFAI) mengenakan jaket denim',
   },
   {
-    localUrl: '/assets/portraits/mufai-portrait-3.webp',
-    srcSet: '/assets/portraits/mufai-portrait-3-480w.webp 480w, /assets/portraits/mufai-portrait-3.webp 729w',
-    driveId: PROFILE_META.portraitDriveIds[2],
-    alt: 'Formal portrait of Muhammad Fadilah Ikhwan (MUFAI) in dark blazer',
-    altId: 'Potret formal Muhammad Fadilah Ikhwan (MUFAI) mengenakan jas gelap',
-  },
-  {
     localUrl: '/assets/portraits/mufai-portrait-4.webp',
     srcSet: '/assets/portraits/mufai-portrait-4-480w.webp 480w, /assets/portraits/mufai-portrait-4.webp 800w',
-    driveId: PROFILE_META.portraitDriveIds[3],
+    sourceUrl: `https://drive.google.com/file/d/${PROFILE_META.portraitDriveIds[3]}/view?usp=sharing`,
     alt: 'Field documentary portrait of Muhammad Fadilah Ikhwan (MUFAI) filming with cinema rig in forest',
     altId: 'Potret dokumenter lapangan Muhammad Fadilah Ikhwan (MUFAI) merekam dengan perangkat kamera di hutan',
   },
@@ -77,6 +77,8 @@ export function EditorialPortrait({ preferredIndex = 0 }: EditorialPortraitProps
             srcSet={activeAsset.srcSet}
             sizes="(max-width: 1023px) 100vw, 440px"
             alt={language === 'id' ? activeAsset.altId : activeAsset.alt}
+            width={729}
+            height={729}
             loading="lazy"
             decoding="async"
             onError={handleImageError}
@@ -108,7 +110,7 @@ export function EditorialPortrait({ preferredIndex = 0 }: EditorialPortraitProps
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#5E5E5E]">
         <span>Muhammad Fadilah Ikhwan · {PROFILE_META.location}</span>
         <a
-          href={`https://drive.google.com/file/d/${activeAsset.driveId}/view?usp=sharing`}
+          href={activeAsset.sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1 text-[#202020] hover:text-[#4656C8] transition-colors"

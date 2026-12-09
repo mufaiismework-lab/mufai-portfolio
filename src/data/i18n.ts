@@ -204,6 +204,7 @@ export interface SiteCopy {
     metaDescription: string;
     title: string;
     subtitle: string;
+    competenciesTitle: string;
     coreCapabilities: string;
     skillsTitle: string;
     skillsSubtitle: string;
@@ -244,6 +245,7 @@ export interface SiteCopy {
     subjectPrefix: string;
     whatToIncludeTitle: string;
     directEmailLabel: string;
+    phoneLabel: string;
     directEmail: string;
     copyEmail: string;
     copiedEmail: string;
@@ -477,6 +479,7 @@ export const SITE_COPY: Record<LanguageCode, SiteCopy> = {
       title: 'Expertise & Capabilities',
       subtitle:
         'Six interconnected practice areas grounded in eight-plus years of production, storytelling, and strategic digital execution.',
+      competenciesTitle: 'Core Competencies',
       coreCapabilities: 'Core Capabilities',
       skillsTitle: 'Technical Tools & Platforms',
       skillsSubtitle: 'Documented production, design, marketing, web, and productivity stack',
@@ -524,6 +527,7 @@ export const SITE_COPY: Record<LanguageCode, SiteCopy> = {
       subjectPrefix: 'Subject:',
       whatToIncludeTitle: 'What to Include',
       directEmailLabel: 'Direct Email',
+      phoneLabel: 'Phone / WhatsApp',
       directEmail: 'Send Email',
       copyEmail: 'Copy Email Address',
       copiedEmail: 'Email Copied',
@@ -757,6 +761,7 @@ export const SITE_COPY: Record<LanguageCode, SiteCopy> = {
       title: 'Keahlian & Kapabilitas',
       subtitle:
         'Enam bidang praktik yang saling terhubung berdasarkan pengalaman lebih dari delapan tahun dalam produksi, penceritaan, dan eksekusi digital strategis.',
+      competenciesTitle: 'Kompetensi Inti',
       coreCapabilities: 'Kapabilitas Inti',
       skillsTitle: 'Perangkat & Platform Teknis',
       skillsSubtitle: 'Rangkaian perangkat produksi, desain, pemasaran, web, dan produktivitas terdokumentasi',
@@ -804,6 +809,7 @@ export const SITE_COPY: Record<LanguageCode, SiteCopy> = {
       subjectPrefix: 'Subjek:',
       whatToIncludeTitle: 'Informasi yang Sebaiknya Disertakan',
       directEmailLabel: 'Email Langsung',
+      phoneLabel: 'Telepon / WhatsApp',
       directEmail: 'Kirim Email',
       copyEmail: 'Salin Alamat Email',
       copiedEmail: 'Email Disalin',

@@ -2,11 +2,12 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { PageMeta } from '../components/PageMeta';
 import { useLanguage } from '../context/LanguageContext';
-import { EXPERTISE_AREAS, TECHNICAL_SKILLS } from '../data/profile';
+import { CORE_COMPETENCIES, EXPERTISE_AREAS, TECHNICAL_SKILLS } from '../data/profile';
 
 export function ExpertisePage() {
   const { language, copy, idBundle } = useLanguage();
   const profileId = language === 'id' ? idBundle?.profileId : undefined;
+  const competencies = profileId?.CORE_COMPETENCIES_ID ?? CORE_COMPETENCIES;
 
   return (
     <>
@@ -24,6 +25,14 @@ export function ExpertisePage() {
             <p className="text-base md:text-lg leading-relaxed text-[#202020]/75">
               {copy.expertise.subtitle}
             </p>
+            <div className="pt-2 border-t border-[#202020]/10">
+              <p className="text-xs font-medium text-[#5E5E5E] mb-1.5">
+                {copy.expertise.competenciesTitle}
+              </p>
+              <p className="text-xs md:text-sm leading-relaxed text-[#202020]/80">
+                {competencies.join(' · ')}
+              </p>
+            </div>
           </div>
         </div>
       </section>

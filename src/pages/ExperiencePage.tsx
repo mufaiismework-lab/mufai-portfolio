@@ -9,6 +9,7 @@ import {
   MANAGED_ACCOUNTS,
   PROFILE_META,
   TEACHING_AND_TRAINING,
+  TEACHING_CURRICULUM_NOTE,
 } from '../data/profile';
 
 export function ExperiencePage() {
@@ -18,6 +19,7 @@ export function ExperiencePage() {
   const profileId = language === 'id' ? idBundle?.profileId : undefined;
   const communityId = profileId?.COMMUNITY_LEADERSHIP_ID;
   const awardsId = profileId?.AWARDS_AND_JUDGING_ID;
+  const curriculumNote = profileId?.TEACHING_CURRICULUM_NOTE_ID ?? TEACHING_CURRICULUM_NOTE;
 
   return (
     <>
@@ -39,7 +41,9 @@ export function ExperiencePage() {
 
           <a
             href={PROFILE_META.cvPdfPath}
-            download="Muhammad_Fadilah_Ikhwan-CV-2026.pdf"
+            download="MUFAI-CV-2026.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 max-w-full px-5 py-3 text-sm font-medium bg-[#202020] text-[#FFFFFF] hover:bg-[#4656C8] transition-colors sm:whitespace-nowrap shrink-0 self-start md:self-auto"
           >
             <Download className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -115,6 +119,9 @@ export function ExperiencePage() {
               );
             })}
           </div>
+          <p className="mt-6 text-xs md:text-sm leading-relaxed text-[#5E5E5E]">
+            {curriculumNote}
+          </p>
         </div>
       </section>
 

@@ -322,7 +322,7 @@ export function getPreferredOrientation(project: Project): AssetOrientation {
   return 'wide';
 }
 
-const YOUTUBE_MQ_ONLY_IDS = new Set([
+export const YOUTUBE_MQ_ONLY_IDS = new Set([
   'Wa-FQXK5h2g',
   'lzq-7tUk2Lg',
   'Il7T80RH2D8',

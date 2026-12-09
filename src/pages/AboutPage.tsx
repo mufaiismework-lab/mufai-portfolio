@@ -139,7 +139,9 @@ export function AboutPage() {
               <div className="pt-4 flex flex-wrap items-center gap-4">
                 <a
                   href={PROFILE_META.cvPdfPath}
-                  download="Muhammad_Fadilah_Ikhwan-CV-2026.pdf"
+                  download="MUFAI-CV-2026.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 max-w-full px-6 py-3.5 text-sm font-medium bg-[#202020] text-[#FFFFFF] hover:bg-[#4656C8] transition-colors sm:whitespace-nowrap"
                 >
                   <Download className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -157,7 +159,7 @@ export function AboutPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <EditorialPortrait preferredIndex={3} />
+              <EditorialPortrait preferredIndex={0} />
             </div>
           </div>
         </div>

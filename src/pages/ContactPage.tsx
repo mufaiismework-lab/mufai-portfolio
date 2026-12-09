@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, Check, Copy, Download, Mail, MapPin } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Download, Mail, MapPin, Phone } from 'lucide-react';
 import { PageMeta } from '../components/PageMeta';
 import { useLanguage } from '../context/LanguageContext';
 import { PROFILE_META } from '../data/profile';
@@ -199,6 +199,19 @@ export function ContactPage() {
 
               <div className="pt-6 border-t border-[#202020]/10">
                 <p className="text-xs font-medium text-[#5E5E5E]">
+                  {copy.contact.phoneLabel}
+                </p>
+                <a
+                  href={`tel:${PROFILE_META.phone.replace(/[^+\d]/g, '')}`}
+                  className="mt-2 inline-flex items-center gap-2 text-base font-medium text-[#202020] hover:text-[#4656C8] transition-colors tabular-nums"
+                >
+                  <Phone className="w-4 h-4 text-[#4656C8]" aria-hidden="true" />
+                  <span>{PROFILE_META.phone}</span>
+                </a>
+              </div>
+
+              <div className="pt-6 border-t border-[#202020]/10">
+                <p className="text-xs font-medium text-[#5E5E5E]">
                   {copy.contact.locationLabel}
                 </p>
                 <p className="mt-2 inline-flex items-center gap-2 text-base font-medium text-[#202020]">
@@ -236,7 +249,9 @@ export function ContactPage() {
               <div className="pt-6 border-t border-[#202020]/10">
                 <a
                   href={PROFILE_META.cvPdfPath}
-                  download="Muhammad_Fadilah_Ikhwan-CV-2026.pdf"
+                  download="MUFAI-CV-2026.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm font-medium bg-[#202020] text-[#FFFFFF] hover:bg-[#4656C8] transition-colors"
                 >
                   <Download className="w-4 h-4" aria-hidden="true" />
